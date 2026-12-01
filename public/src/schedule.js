@@ -1,7 +1,7 @@
 // Which game runs on which day. The daily agent adds a module in ./games/ and a line here.
 // Days without an entry fall back to rotating through GAMES.
 
-export const GAMES = ['asteroids', 'quiz', 'heatwave', 'tightrope', 'fireflies', 'kite', 'twins', 'storm', 'sealshow', 'amoeba', 'sheepdog', 'lilyleap', 'seam', 'marble', 'ducklings', 'catsdogs', 'pancakes', 'toys', 'sidewinder', 'highsteel', 'spire', 'timber', 'upwind', 'pinball', 'crab', 'cart', 'balloon', 'polar', 'soup', 'tubemail', 'ninja', 'saloon', 'sumobots', 'paradise', 'halfpipe', 'champagne', 'graveyard', 'crates', 'wetpaint', 'walkies', 'kingwalk', 'rooftop', 'whirlpool', 'hose', 'sheepcount', 'snowball', 'warren', 'orbit', 'canal', 'hotrocks', 'octohockey', 'junction', 'wobble', 'soap', 'pour', 'hickory', 'sushi', 'temple', 'cookies', 'shelflife', 'socks', 'sandpiper', 'timeout', 'popparty', 'hoedown', 'glassact', 'moonswing', 'peloton', 'thinice'];
+export const GAMES = ['asteroids', 'quiz', 'heatwave', 'tightrope', 'fireflies', 'kite', 'twins', 'storm', 'sealshow', 'amoeba', 'sheepdog', 'lilyleap', 'seam', 'marble', 'ducklings', 'catsdogs', 'pancakes', 'toys', 'sidewinder', 'highsteel', 'spire', 'timber', 'upwind', 'pinball', 'crab', 'cart', 'balloon', 'polar', 'soup', 'tubemail', 'ninja', 'saloon', 'sumobots', 'paradise', 'halfpipe', 'champagne', 'graveyard', 'crates', 'wetpaint', 'walkies', 'kingwalk', 'rooftop', 'whirlpool', 'hose', 'sheepcount', 'snowball', 'warren', 'orbit', 'canal', 'hotrocks', 'octohockey', 'junction', 'wobble', 'soap', 'pour', 'hickory', 'sushi', 'temple', 'cookies', 'shelflife', 'socks', 'sandpiper', 'timeout', 'popparty', 'hoedown', 'glassact', 'moonswing', 'peloton', 'thinice', 'panpipes'];
 
 export const SCHEDULE = {
   '2026-09-25': 'asteroids',
@@ -73,6 +73,7 @@ export const SCHEDULE = {
   '2026-11-30': 'moonswing',
   '2026-12-01': 'peloton',
   '2026-12-02': 'thinice',
+  '2026-12-03': 'panpipes',
 };
 
 export function gameIdFor(day, dayNum) {
