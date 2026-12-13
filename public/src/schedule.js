@@ -85,6 +85,7 @@ export const SCHEDULE = {
   '2026-12-12': 'inchworm',
   '2026-12-13': 'followspot',
   '2026-12-14': 'ghostlaps',
+  '2026-12-15': 'fairshares',
 };
 
 export function gameIdFor(day, dayNum) {
